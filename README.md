@@ -56,7 +56,7 @@ This extension provides a comprehensive fix by:
 ### Browser extension store
 
   - [x] Edge [Installation address](https://microsoftedge.microsoft.com/addons/detail/nljanbkbbghffgfmafgifpfkajihocfp)
-  - [ ] Chrome Reviewing......
+  - [ ] Chrome [Installation address](https://chromewebstore.google.com/detail/translate-crash-fix/kglckolbnhepgidmbiokohjhdfbiokba)
   - [ ] Safari No plan for now.
 
 ### From Source (Development)
